@@ -87,9 +87,9 @@ pelo olmOCR-2-7B-1025-GGUF e revisão. [Ler](https://pedraangular.app.br/rolo/ho
 
 ## Português
 
-### Silvestre Pinheiro Ferreira — outubro de 2026
+### Silvestre Pinheiro Ferreira — outubro a dezembro de 2026
 
-Duas obras do filósofo luso-brasileiro do século XIX, transcritas dos exemplares
+Três obras do filósofo luso-brasileiro do século XIX, transcritas dos exemplares
 digitalizados (OCR pelo olmOCR-2-7B-1025-GGUF) e conferidas palavra a palavra
 contra o scan, com a ortografia do impresso.
 
@@ -102,6 +102,12 @@ contra o scan, com a ortografia do impresso.
   1814), do exemplar da Biblioteca Nacional.
   [Ler](https://pedraangular.app.br/rolo/aristoteles-categorias-pt-ferreira-1814.html) —
   `urn:cts:greekLit:tlg0086.tlg006.pa-por1`
+- **Prelecções Philosophicas** sobre a Theórica do Discurso e da Linguagem, a
+  Esthética, a Diceósyna e a Cosmologia (Rio de Janeiro, Impressão Régia, 1813),
+  do exemplar de Obras Raras da Biblioteca Nacional, com as erratas do próprio
+  livro aplicadas no texto.
+  [Ler](https://pedraangular.app.br/rolo/ferreira-preleccoes-philosophicas-pt-1813.html) —
+  `urn:cts:pedraAngular:pa0025.pa004`
 
 ## Hebraico
 
